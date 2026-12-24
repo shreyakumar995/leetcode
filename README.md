@@ -183,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/shreyakumar995/leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/shreyakumar995/leetcode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/shreyakumar995/leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/shreyakumar995/leetcode/tree/master/0319-bulb-switcher) |
 | [0836-rectangle-overlap](https://github.com/shreyakumar995/leetcode/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/shreyakumar995/leetcode/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/shreyakumar995/leetcode/tree/master/1406-stone-game-iii) |
@@ -635,4 +636,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/shreyakumar995/leetcode/tree/master/3934-smallest-unique-subarray) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/shreyakumar995/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
